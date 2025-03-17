@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"model","l":"ComplexTask"},{"p":"access","l":"DataPersistence"},{"p":"model","l":"Employee"},{"p":"model","l":"SimpleTask"},{"p":"model","l":"Task"},{"p":"logic","l":"TaskManagement"},{"p":"gui","l":"View.TaskManagerWindow"},{"p":"gui","l":"View"}];updateSearchResults();
