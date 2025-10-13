@@ -1,7 +1,3 @@
-# PT2025_30222_Iacob_Bianca_Assignment_1
-
-
-
 Această aplicație oferă o soluție de gestionare a angajaților și a sarcinilor atribuite acestora, având o interfață grafică dezvoltată cu Java Swing. Sistemul permite definirea de sarcini simple sau complexe (care pot conține sub-sarcini), urmărirea progresului acestora și asocierea lor cu angajați. Persistența datelor este realizată prin serializare, astfel încât informațiile introduse sunt salvate și încărcate automat la rulări ulterioare ale aplicației.
 
 
